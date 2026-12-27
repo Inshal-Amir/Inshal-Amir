@@ -25,16 +25,6 @@ Hi, I'm Inshal, an AI developer and automation engineer from Rawalpindi, Pakista
 
 <br>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/t-clients-dark.svg"><img src="./assets/t-clients-light.svg" height="46" alt="Client work"></picture>
-
-<p align="center">
-<img src="./assets/c-lawmatics.svg" width="274" alt="Lawmatics, United States. A voice agent that answers calls 24/7, books appointments and updates the CRM.">
-<img src="./assets/c-ahli.svg" width="274" alt="Ahli Bank, Qatar. Internal audit management and workflow automation.">
-<a href="https://gosmooth.ai"><img src="./assets/c-gosmooth.svg" width="274" alt="GoSmooth, NexusBridge, Morocco. An AI sales agent for online stores on WhatsApp, Instagram and Messenger."></a>
-</p>
-
-<br>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/t-tools-dark.svg"><img src="./assets/t-tools-light.svg" height="46" alt="What I work with"></picture>
 
 <p align="center"><img src="./assets/tools.svg" width="100%" alt="n8n, OpenAI, LangGraph, MCP, ElevenLabs, Twilio, Supabase, Python, FastAPI, TypeScript, React, Next.js, PostgreSQL, Docker"></p>
